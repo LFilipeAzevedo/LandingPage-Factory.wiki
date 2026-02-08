@@ -1,7 +1,7 @@
 📘 Landing Page Factory - Guia do Desenvolvedor (Wiki)
 Bem-vindo à documentação técnica do Landing Page Factory. Este guia visa ajudar novos colaboradores a configurar o ambiente, entender a arquitetura e realizar deploys.
 
-1. # 🚀 Como Iniciar (Setup)
+# 🚀 Como Iniciar (Setup)
 ## Pré-requisitos
 * Node.js (v18+)
 * NPM ou Yarn
