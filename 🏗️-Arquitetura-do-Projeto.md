@@ -13,8 +13,8 @@
 
 * **/client/src/components:** Componentes UI reutilizáveis.
 
-                    * **/Admin:** Área logada (Editor, Dashboard, Planos).
-                    * **/Public:** Landing generated pages.
+     * **/Admin:** Área logada (Editor, Dashboard, Planos).
+     * **/Public:** Landing generated pages.
 
 
 * **/client/src/context:** Gerenciamento de estado global (**AuthContext**).
