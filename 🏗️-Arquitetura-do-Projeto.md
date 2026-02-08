@@ -7,7 +7,7 @@
     * **admin.js:** Rotas protegidas de administração.
 
 * **/server/db.js:** Singleton de conexão com SQLite. Gerencia migrações automáticas de tabela.
-*** /server/services:** Lógica de negócios isolada (ex: **emailService.js**).
+* **/server/services:** Lógica de negócios isolada (ex: **emailService.js**).
 
 
 # Frontend (React + Vite)
