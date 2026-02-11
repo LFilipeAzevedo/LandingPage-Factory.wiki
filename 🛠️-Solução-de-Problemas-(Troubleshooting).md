@@ -1,7 +1,7 @@
 # **1. E-mails não chegam (Produção)**
 
 * Erro: O Brevo bloqueia o envio se o remetente não for verificado.
-* Solução: Verifique se a variável **EMAIL_USER **no Railway é EXATAMENTE igual ao e-mail listado como "Verificado" no painel do Brevo. Se você usar seu e-mail pessoal no Railway mas o Brevo esperar **contato@seusite.com**, o envio falhará silenciosamente ou com erro 400.
+* Solução: Verifique se a variável **EMAIL_USER** no Railway é EXATAMENTE igual ao e-mail listado como "Verificado" no painel do Brevo. Se você usar seu e-mail pessoal no Railway mas o Brevo esperar **contato@seusite.com**, o envio falhará silenciosamente ou com erro 400.
 
 # **2. Erro "403 Forbidden" ao Logar**
 
